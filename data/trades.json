@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-11-20",
+  "symbol": "GOOGL",
+  "action": "trim",
+  "side": "buy",
+  "qty": 34.0,
+  "price": 281.41,
+  "realized_pnl": 211.49,
+  "rule": "vol-regime cap",
+  "vix": 28.850000381469727,
+  "tier": null
+ },
+ {
+  "date": "2026-11-20",
+  "symbol": "AAPL",
+  "action": "trim",
+  "side": "sell",
+  "qty": 123.0,
+  "price": 349.77,
+  "realized_pnl": 2279.63,
+  "rule": "vol-regime cap",
+  "vix": 28.850000381469727,
+  "tier": null
+ },
+ {
+  "date": "2026-11-20",
+  "symbol": "GLD",
+  "action": "trim",
+  "side": "buy",
+  "qty": 22.0,
+  "price": 327.65,
+  "realized_pnl": 1074.61,
+  "rule": "vol-regime cap",
+  "vix": 28.850000381469727,
+  "tier": null
+ },
+ {
+  "date": "2026-11-20",
+  "symbol": "UUP",
+  "action": "trim",
+  "side": "sell",
+  "qty": 1056.0,
+  "price": 29.6,
+  "realized_pnl": 855.12,
+  "rule": "vol-regime cap",
+  "vix": 28.850000381469727,
+  "tier": null
+ },
+ {
+  "date": "2026-11-20",
+  "symbol": "XLV",
+  "action": "trim",
+  "side": "sell",
+  "qty": 164.0,
+  "price": 179.45,
+  "realized_pnl": 1207.04,
+  "rule": "vol-regime cap",
+  "vix": 28.850000381469727,
+  "tier": null
+ },
+ {
   "date": "2026-11-18",
   "symbol": "MSFT",
   "action": "exit",
