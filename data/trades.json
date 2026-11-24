@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-23",
+  "symbol": "AMZN",
+  "action": "exit",
+  "side": "sell",
+  "qty": 48.0,
+  "price": 255.45,
+  "realized_pnl": -279.28,
+  "rule": "trend exit",
+  "vix": 28.639999389648438,
+  "tier": null
+ },
+ {
   "date": "2026-11-20",
   "symbol": "GOOGL",
   "action": "trim",
