@@ -730,5 +730,11 @@
   "session": 122,
   "nav": 1008856.83,
   "drawdown_pct": 0.0245
+ },
+ {
+  "date": "2026-12-02",
+  "session": 123,
+  "nav": 1009811.86,
+  "drawdown_pct": 0.0236
  }
 ]
