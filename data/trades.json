@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-12-03",
+  "symbol": "AAPL",
+  "action": "add",
+  "side": "buy",
+  "qty": 36.0,
+  "price": 345.27,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.719999313354492,
+  "tier": "Risk-On"
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "SLV",
+  "action": "add",
+  "side": "sell",
+  "qty": 271.0,
+  "price": 41.78,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.719999313354492,
+  "tier": "Risk-On"
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "CPER",
+  "action": "add",
+  "side": "sell",
+  "qty": 3.0,
+  "price": 33.58,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.719999313354492,
+  "tier": "Risk-On"
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "GLD",
+  "action": "add",
+  "side": "sell",
+  "qty": 27.0,
+  "price": 344.76,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.719999313354492,
+  "tier": "Risk-On"
+ },
+ {
+  "date": "2026-12-03",
+  "symbol": "FXI",
+  "action": "add",
+  "side": "sell",
+  "qty": 11.0,
+  "price": 31.21,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.719999313354492,
+  "tier": "Risk-On"
+ },
+ {
   "date": "2026-12-02",
   "symbol": "GOOGL",
   "action": "add",
