@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-07",
+  "symbol": "META",
+  "action": "exit",
+  "side": "buy",
+  "qty": 31.0,
+  "price": 649.13,
+  "realized_pnl": -76.95,
+  "rule": "trend exit",
+  "vix": 22.950000762939453,
+  "tier": null
+ },
+ {
   "date": "2026-12-04",
   "symbol": "GOOGL",
   "action": "add",
