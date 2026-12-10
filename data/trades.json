@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-09",
+  "symbol": "UUP",
+  "action": "add",
+  "side": "buy",
+  "qty": 338.0,
+  "price": 29.94,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 21.059999465942383,
+  "tier": "Elevated"
+ },
+ {
   "date": "2026-12-07",
   "symbol": "META",
   "action": "exit",
