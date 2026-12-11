@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-10",
+  "symbol": "CPER",
+  "action": "add",
+  "side": "sell",
+  "qty": 4.0,
+  "price": 33.12,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 20.420000076293945,
+  "tier": "Elevated"
+ },
+ {
+  "date": "2026-12-10",
+  "symbol": "UUP",
+  "action": "add",
+  "side": "buy",
+  "qty": 337.0,
+  "price": 30.15,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 20.420000076293945,
+  "tier": "Elevated"
+ },
+ {
   "date": "2026-12-09",
   "symbol": "UUP",
   "action": "add",
