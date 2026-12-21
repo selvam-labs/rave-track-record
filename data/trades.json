@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-18",
+  "symbol": "NVDA",
+  "action": "open",
+  "side": "sell",
+  "qty": 149.0,
+  "price": 135.88,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.770000457763672,
+  "tier": "Risk-On"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "TSLA",
+  "action": "open",
+  "side": "sell",
+  "qty": 52.0,
+  "price": 387.9,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.770000457763672,
+  "tier": "Risk-On"
+ },
+ {
+  "date": "2026-12-18",
+  "symbol": "UUP",
+  "action": "add",
+  "side": "buy",
+  "qty": 315.0,
+  "price": 30.46,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 19.770000457763672,
+  "tier": "Risk-On"
+ },
+ {
   "date": "2026-12-16",
   "symbol": "XLV",
   "action": "exit",
