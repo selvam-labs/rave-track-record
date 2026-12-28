@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-24",
+  "symbol": "UUP",
+  "action": "add",
+  "side": "buy",
+  "qty": 9.0,
+  "price": 29.67,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 15.279999732971191,
+  "tier": "Risk-On"
+ },
+ {
   "date": "2026-12-23",
   "symbol": "UUP",
   "action": "add",
