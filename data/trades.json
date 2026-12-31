@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-30",
+  "symbol": "AMZN",
+  "action": "open",
+  "side": "buy",
+  "qty": 92.0,
+  "price": 273.9,
+  "realized_pnl": 0.0,
+  "rule": "tranche build",
+  "vix": 15.539999961853027,
+  "tier": "Risk-On"
+ },
+ {
   "date": "2026-12-24",
   "symbol": "UUP",
   "action": "add",
